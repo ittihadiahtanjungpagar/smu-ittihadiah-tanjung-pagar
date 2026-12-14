@@ -61,17 +61,22 @@ Jika tiada sambungan, pelayar menggunakan font fallback tempatan.
 
 ## Kandungan & ketepatan
 
-Teks disusun daripada `Kajian_Profil_SMUA_Al_Ittihadiah_Tanjung_Pagar.docx`
-(laporan kajian sumber awam bertarikh 20 November 2026). Nota "perlu pengesahan"
-sengaja dikekalkan pada bahagian sejarah, kurikulum, aktiviti, kemudahan dan peta.
-Laman ini **belum disahkan** sebagai profil rasmi sekolah/YIK.
+Teks asas disusun daripada `Kajian_Profil_SMUA_Al_Ittihadiah_Tanjung_Pagar.docx`
+(laporan kajian sumber awam bertarikh 20 November 2026). Maklumat sesi 2026 —
+statistik warga sekolah, barisan pentadbir, peringkat persekolahan, peperiksaan,
+ko-kurikulum, rumah sukan, Mahrajan Riadhi, pencapaian MASSAK dan takwim — telah
+dikemas kini daripada maklumat rasmi yang diberikan pihak sekolah.
 
-Sebelum diterbitkan secara rasmi, sahkan dengan pihak sekolah:
+Hubungan rasmi daripada kepala surat sekolah: `smuaitp@gmail.com`,
+`011-6573269` / `013-6573269`.
 
-- Nama pengetua/mudir, enrolmen semasa, jadual peperiksaan dan kurikulum.
-- Status pembaikan bumbung dan saluran sumbangan yang sah.
-- E-mel `smuaitp@gmail.com` (rekod lama).
-- Alamat pos rasmi (GPS sekolah sudah ditanda pada peta).
+Pendaftaran Sesi 2027: pelajar baharu pada 29 Disember 2026, pelajar sedia ada
+pada 30 Disember 2026. Tentatif dan lokasi dipaparkan dalam bahagian 07 Kemasukan.
+
+Masih perlu disahkan dengan pihak sekolah:
+
+- Kadar yuran terperinci.
+- Saluran sumbangan rasmi yang sah.
 
 ## GPS sekolah
 
